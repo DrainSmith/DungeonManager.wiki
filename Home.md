@@ -1,0 +1,1 @@
+To get started make sure you have .NET 4.5.1 installed. Next either download the source and build the project in Visual Studio 2013 or download the .exe. Then simply run the .exe. 
